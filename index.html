@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Resources for Developers</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🆓</text></svg>" />
+  <meta name="description" content="Curated directory of 40+ free tools and resources for developers — hosting, domains, APIs, AI, databases, and more." />
+</head>
+<body>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">🔥 6,900+ Developers Love This</div>
+        <h1>Everything You Need to <span class="gradient-text">Build for Free</span></h1>
+        <p class="hero-subtitle">
+          40+ curated free resources — domains, hosting, cloud tiers, AI tools, APIs, databases, and more.
+          No credit card required. Start building your next project today.
+        </p>
+        <div class="search-wrapper">
+          <svg class="search-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M17.5 17.5L13.875 13.875M15.8333 9.16667C15.8333 12.8486 12.8486 15.8333 9.16667 15.8333C5.48477 15.8333 2.5 12.8486 2.5 9.16667C2.5 5.48477 5.48477 2.5 9.16667 2.5C12.8486 2.5 15.8333 5.48477 15.8333 9.16667Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <input type="text" id="searchInput" placeholder="Search resources..." autocomplete="off" />
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number">10</span>
+            <span class="stat-label">Categories</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" id="totalCount">46</span>
+            <span class="stat-label">Resources</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Free</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Category Tabs -->
+  <section class="categories-section">
+    <div class="container">
+      <div class="category-tabs" id="categoryTabs">
+        <button class="tab active" data-category="all">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M3 5L10 9L17 5L10 1L3 5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M3 10L10 14L17 10" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M3 15L10 19L17 15" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          All
+        </button>
+        <button class="tab" data-category="Free Domains">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M2 10H18M10 2C12.2 4.5 13.5 7 14 10C13.5 13 12.2 15.5 10 18C7.8 15.5 6.5 13 6 10C6.5 7 7.8 4.5 10 2Z" stroke="currentColor" stroke-width="1.5"/></svg>
+          Domains
+        </button>
+        <button class="tab" data-category="Free Hosting">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M2 4H18V14H2V4Z" stroke="currentColor" stroke-width="1.5"/><path d="M6 1V4M14 1V4M8 10H12M8 13H12M2 10V14M18 10V14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          Hosting
+        </button>
+        <button class="tab" data-category="Cloud Free Tiers">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M5 14C2.79086 14 1 12.2091 1 10C1 7.79086 2.79086 6 5 6C5.02588 6 5.05174 6.00015 5.07757 6.00046C5.29503 3.72123 7.23664 2 9.5 2C11.7634 2 13.705 3.72123 13.9224 6.00046C13.9483 6.00015 13.9741 6 14 6C16.2091 6 18 7.79086 18 10C18 12.2091 16.2091 14 14 14" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          Cloud
+        </button>
+        <button class="tab" data-category="AI/ML Free Tools">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M10 2V18M2 10H18M4 4L16 16M16 4L4 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          AI/ML
+        </button>
+        <button class="tab" data-category="APIs">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M12 4H18V10M8 16H2V10M18 4L2 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          APIs
+        </button>
+        <button class="tab" data-category="CI/CD">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><circle cx="5" cy="5" r="3" stroke="currentColor" stroke-width="1.5"/><circle cx="15" cy="15" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M7 7L13 13" stroke="currentColor" stroke-width="1.5"/></svg>
+          CI/CD
+        </button>
+        <button class="tab" data-category="Testing Tools">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M2 4C2 2.89543 2.89543 2 4 2H16C17.1046 2 18 2.89543 18 4V16C18 17.1046 17.1046 18 16 18H4C2.89543 18 2 17.1046 2 16V4Z" stroke="currentColor" stroke-width="1.5"/><path d="M7 10L9 12L13 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Testing
+        </button>
+        <button class="tab" data-category="Design Resources">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="10" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M10 2V7M10 13V18M2 10H7M13 10H18" stroke="currentColor" stroke-width="1.5"/></svg>
+          Design
+        </button>
+        <button class="tab" data-category="Databases">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><ellipse cx="10" cy="5" rx="7" ry="2.5" stroke="currentColor" stroke-width="1.5"/><path d="M3 5V15C3 16.3807 6.13401 17.5 10 17.5C13.866 17.5 17 16.3807 17 15V5" stroke="currentColor" stroke-width="1.5"/><path d="M3 10C3 11.3807 6.13401 12.5 10 12.5C13.866 12.5 17 11.3807 17 10" stroke="currentColor" stroke-width="1.5"/></svg>
+          Databases
+        </button>
+        <button class="tab" data-category="Monitoring">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M1 14L6 8L10 12L14 6L19 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 5H19V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Monitoring
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources Grid -->
+  <section class="resources-section">
+    <div class="container">
+      <div class="results-info">
+        <span id="resultsCount">46 resources</span>
+      </div>
+      <div class="resources-grid" id="resourcesGrid">
+        <!-- Cards rendered by JS -->
+      </div>
+      <div class="empty-state" id="emptyState">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="M21 21L16.65 16.65"/></svg>
+        <h3>No resources found</h3>
+        <p>Try a different search term or clear the filter.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>Free Resources for Developers &mdash; built with ❤️</p>
+      <p>All listed services offer genuine free tiers. Verify current terms on each service's website.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

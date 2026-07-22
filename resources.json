@@ -1,0 +1,434 @@
+[
+  {
+    "id": "freenom",
+    "name": "Freenom",
+    "description": "Free domains (.tk, .ml, .cf, .ga, .gq) — the most popular free domain provider. Note: service has been intermittent recently.",
+    "url": "https://www.freenom.com",
+    "category": "Free Domains",
+    "tags": ["domains", "dns", "free domain"],
+    "free_tier_detail": "100% free .tk, .ml, .cf, .ga, .gq domains for 12 months, renewable"
+  },
+  {
+    "id": "nic-eu",
+    "name": "EU.org",
+    "description": "Free subdomains under eu.org — great for personal projects and portfolios with DNS management.",
+    "url": "https://nic.eu.org",
+    "category": "Free Domains",
+    "tags": ["domains", "subdomain", "dns"],
+    "free_tier_detail": "Completely free subdomain registration with DNS management"
+  },
+  {
+    "id": "freedns",
+    "name": "FreeDNS (Afraid.org)",
+    "description": "Thousands of free subdomains from generous domain owners. Also offers free DNS hosting.",
+    "url": "https://freedns.afraid.org",
+    "category": "Free Domains",
+    "tags": ["domains", "dns", "subdomain"],
+    "free_tier_detail": "Free subdomain from 1000+ public domains, free DNS hosting"
+  },
+  {
+    "id": "nipio",
+    "name": "nip.io",
+    "description": "Free wildcard DNS service — maps *.nip.io to any IP address. Perfect for local development and testing.",
+    "url": "https://nip.io",
+    "category": "Free Domains",
+    "tags": ["domains", "dns", "dev-tools"],
+    "free_tier_detail": "100% free wildcard DNS resolution"
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel",
+    "description": "Deploy frontend apps instantly with SSL, CDN, and serverless functions. Ideal for Next.js, React, and static sites.",
+    "url": "https://vercel.com",
+    "category": "Free Hosting",
+    "tags": ["hosting", "serverless", "cdn", "deploy"],
+    "free_tier_detail": "Free: 100GB bandwidth, 100hrs serverless compute, SSL, CDN — no credit card"
+  },
+  {
+    "id": "netlify",
+    "name": "Netlify",
+    "description": "All-in-one platform for deploying static sites and serverless functions with form handling and split testing.",
+    "url": "https://netlify.com",
+    "category": "Free Hosting",
+    "tags": ["hosting", "serverless", "cdn", "deploy"],
+    "free_tier_detail": "Free: 100GB bandwidth, 300 build minutes/mo, form handling, serverless functions"
+  },
+  {
+    "id": "github-pages",
+    "name": "GitHub Pages",
+    "description": "Free static site hosting directly from GitHub repositories. Perfect for docs, portfolios, and project sites.",
+    "url": "https://pages.github.com",
+    "category": "Free Hosting",
+    "tags": ["hosting", "static-site", "git", "deploy"],
+    "free_tier_detail": "100% free, 1GB storage, 100GB bandwidth/mo, custom domains"
+  },
+  {
+    "id": "cloudflare-pages",
+    "name": "Cloudflare Pages",
+    "description": "Deploy static sites and frontend apps on Cloudflare's global edge network. Unmetered bandwidth.",
+    "url": "https://pages.cloudflare.com",
+    "category": "Free Hosting",
+    "tags": ["hosting", "cdn", "edge", "deploy"],
+    "free_tier_detail": "Free: unmetered bandwidth, 500 builds/mo, 1GB storage, CI/CD, SSL"
+  },
+  {
+    "id": "render",
+    "name": "Render",
+    "description": "Unified cloud for hosting static sites, web services, databases, and cron jobs with SSL.",
+    "url": "https://render.com",
+    "category": "Free Hosting",
+    "tags": ["hosting", "backend", "deploy", "ssl"],
+    "free_tier_detail": "Free tier: static sites, web services (sleep after inactivity), PostgreSQL, Redis"
+  },
+  {
+    "id": "flyio",
+    "name": "Fly.io",
+    "description": "Deploy Docker containers close to users worldwide. Free tier for small apps with shared VMs.",
+    "url": "https://fly.io",
+    "category": "Free Hosting",
+    "tags": ["hosting", "docker", "containers", "edge"],
+    "free_tier_detail": "Free: up to 3 shared VMs, 3GB persistent storage, 160GB outbound data"
+  },
+  {
+    "id": "aws-free-tier",
+    "name": "AWS Free Tier",
+    "description": "12 months of free access to key AWS services: EC2, S3, Lambda, RDS, DynamoDB and more.",
+    "url": "https://aws.amazon.com/free",
+    "category": "Cloud Free Tiers",
+    "tags": ["cloud", "aws", "compute", "storage"],
+    "free_tier_detail": "12 months: 750hrs EC2, 5GB S3, 1M Lambda requests, 20GB RDS"
+  },
+  {
+    "id": "google-cloud-free",
+    "name": "Google Cloud Free Tier",
+    "description": "Always-free tier plus $300 credit for 90 days. Includes Cloud Run, Cloud Storage, Firestore, BigQuery.",
+    "url": "https://cloud.google.com/free",
+    "category": "Cloud Free Tiers",
+    "tags": ["cloud", "gcp", "compute", "serverless"],
+    "free_tier_detail": "$300 credit for 90 days + always free: 2M Cloud Functions, 1GB Firestore, 5GB storage"
+  },
+  {
+    "id": "azure-free",
+    "name": "Microsoft Azure Free",
+    "description": "$200 credit for 30 days plus always-free services including App Service, Functions, Cosmos DB.",
+    "url": "https://azure.microsoft.com/free",
+    "category": "Cloud Free Tiers",
+    "tags": ["cloud", "azure", "microsoft", "compute"],
+    "free_tier_detail": "$200 credit first month + always free: 10 web apps, 1M Functions, 1GB Cosmos DB"
+  },
+  {
+    "id": "oracle-free",
+    "name": "Oracle Cloud Always Free",
+    "description": "Two AMD VMs, up to 4 ARM cores (24GB RAM), and generous storage — all permanently free with no time limit.",
+    "url": "https://www.oracle.com/cloud/free",
+    "category": "Cloud Free Tiers",
+    "tags": ["cloud", "oracle", "vms", "compute"],
+    "free_tier_detail": "Always free: 2 AMD VMs, 4 ARM cores/24GB, 200GB storage, 10TB data transfer"
+  },
+  {
+    "id": "openai-api",
+    "name": "OpenAI API",
+    "description": "Access GPT models, DALL-E, Whisper, and embeddings. Free credits for new users to get started.",
+    "url": "https://platform.openai.com",
+    "category": "AI/ML Free Tools",
+    "tags": ["ai", "gpt", "llm", "api"],
+    "free_tier_detail": "$5-18 free credits for new users, usage-based after"
+  },
+  {
+    "id": "google-colab",
+    "name": "Google Colab",
+    "description": "Free Jupyter notebook environment with GPU (T4/K80) and TPU access. No setup required — runs in browser.",
+    "url": "https://colab.research.google.com",
+    "category": "AI/ML Free Tools",
+    "tags": ["ai", "ml", "notebook", "gpu"],
+    "free_tier_detail": "Free: GPU (NVIDIA T4), TPU, 12GB RAM, 100GB storage — no credit card"
+  },
+  {
+    "id": "huggingface",
+    "name": "Hugging Face",
+    "description": "Hosting for ML models, datasets, and Spaces (demo apps). Community of 500K+ models and 250K+ datasets.",
+    "url": "https://huggingface.co",
+    "category": "AI/ML Free Tools",
+    "tags": ["ai", "ml", "models", "hosting"],
+    "free_tier_detail": "Free: model hosting, Spaces (CPU), datasets, inference API (30K requests/mo)"
+  },
+  {
+    "id": "poe",
+    "name": "Poe by Quora",
+    "description": "All-in-one AI chat platform with GPT-4, Claude, Gemini, and more. Create custom bots with existing models.",
+    "url": "https://poe.com",
+    "category": "AI/ML Free Tools",
+    "tags": ["ai", "chat", "llm", "bots"],
+    "free_tier_detail": "Free daily messages across all models, $20/mo for unlimited access"
+  },
+  {
+    "id": "anthropic-api",
+    "name": "Anthropic Claude API",
+    "description": "Access Claude 3.5 Sonnet and Haiku models. Free credits for API experimentation.",
+    "url": "https://console.anthropic.com",
+    "category": "AI/ML Free Tools",
+    "tags": ["ai", "claude", "llm", "api"],
+    "free_tier_detail": "$5 free API credits, $20/mo for Claude Pro subscription"
+  },
+  {
+    "id": "replicate",
+    "name": "Replicate",
+    "description": "Run open-source ML models via API — image generation, LLMs, audio, video. Pay per inference with free tier.",
+    "url": "https://replicate.com",
+    "category": "AI/ML Free Tools",
+    "tags": ["ai", "ml", "api", "models"],
+    "free_tier_detail": "Free tier with limited compute time, then pay-as-you-go"
+  },
+  {
+    "id": "public-apis",
+    "name": "Public APIs",
+    "description": "Curated list of 1400+ free public APIs for development and prototyping. The largest API collection on GitHub.",
+    "url": "https://github.com/public-apis/public-apis",
+    "category": "APIs",
+    "tags": ["api", "public-api", "open-source"],
+    "free_tier_detail": "100% free and open-source directory of free APIs"
+  },
+  {
+    "id": "rapidapi",
+    "name": "RapidAPI",
+    "description": "API marketplace with thousands of public APIs. Free tier on most APIs with limited requests per month.",
+    "url": "https://rapidapi.com",
+    "category": "APIs",
+    "tags": ["api", "marketplace", "hub"],
+    "free_tier_detail": "Free tier on most APIs (typically 100-500 requests/mo)"
+  },
+  {
+    "id": "jsonplaceholder",
+    "name": "JSONPlaceholder",
+    "description": "Fake REST API for testing and prototyping. Provides realistic fake data — posts, comments, users, todos.",
+    "url": "https://jsonplaceholder.typicode.com",
+    "category": "APIs",
+    "tags": ["api", "testing", "mock", "prototyping"],
+    "free_tier_detail": "100% free, no API key required, unlimited requests"
+  },
+  {
+    "id": "openweathermap",
+    "name": "OpenWeatherMap",
+    "description": "Free weather API — current weather, forecasts, historical data. One of the most popular free APIs.",
+    "url": "https://openweathermap.org/api",
+    "category": "APIs",
+    "tags": ["api", "weather", "data"],
+    "free_tier_detail": "Free: 1,000 calls/day, current weather + 5-day forecast"
+  },
+  {
+    "id": "github-actions",
+    "name": "GitHub Actions",
+    "description": "CI/CD directly in GitHub repos. Automate builds, tests, and deployments with free minutes for public repos.",
+    "url": "https://github.com/features/actions",
+    "category": "CI/CD",
+    "tags": ["ci-cd", "automation", "devops"],
+    "free_tier_detail": "Free: 2,000 min/mo for private repos, unlimited for public repos"
+  },
+  {
+    "id": "gitlab-ci",
+    "name": "GitLab CI/CD",
+    "description": "Built-in CI/CD with GitLab. Auto DevOps, container registry, and 400 compute minutes per month free.",
+    "url": "https://docs.gitlab.com/ee/ci",
+    "category": "CI/CD",
+    "tags": ["ci-cd", "automation", "devops"],
+    "free_tier_detail": "Free: 400 compute minutes/mo, 5GB storage, container registry"
+  },
+  {
+    "id": "circleci",
+    "name": "CircleCI",
+    "description": "Fast CI/CD with Docker support and parallel job execution. Free tier for small teams.",
+    "url": "https://circleci.com",
+    "category": "CI/CD",
+    "tags": ["ci-cd", "automation", "devops"],
+    "free_tier_detail": "Free: 6,000 build minutes/mo, 1 concurrent job, 2GB storage"
+  },
+  {
+    "id": "jenkins",
+    "name": "Jenkins",
+    "description": "Open-source automation server for CI/CD with 1800+ plugins. Self-hosted, completely free.",
+    "url": "https://www.jenkins.io",
+    "category": "CI/CD",
+    "tags": ["ci-cd", "automation", "open-source"],
+    "free_tier_detail": "100% free and open-source, self-hosted"
+  },
+  {
+    "id": "postman",
+    "name": "Postman",
+    "description": "API development and testing platform. Design, test, document, and monitor APIs with a collaborative workspace.",
+    "url": "https://www.postman.com",
+    "category": "Testing Tools",
+    "tags": ["api", "testing", "collaboration"],
+    "free_tier_detail": "Free: 3 collaborators, 1000 API requests/mo, basic monitoring"
+  },
+  {
+    "id": "insomnia",
+    "name": "Insomnia",
+    "description": "Open-source API client for REST, GraphQL, and gRPC. Local first with optional cloud sync.",
+    "url": "https://insomnia.rest",
+    "category": "Testing Tools",
+    "tags": ["api", "testing", "open-source"],
+    "free_tier_detail": "Free for local use, paid plans for collaboration"
+  },
+  {
+    "id": "cypress",
+    "name": "Cypress",
+    "description": "Fast, reliable end-to-end testing framework for anything that runs in a browser. Open-source with free dashboard.",
+    "url": "https://www.cypress.io",
+    "category": "Testing Tools",
+    "tags": ["testing", "e2e", "automation"],
+    "free_tier_detail": "Free: open-source test runner, 500 recordings/mo on public dashboard"
+  },
+  {
+    "id": "playwright",
+    "name": "Playwright",
+    "description": "Microsoft's modern end-to-end testing framework. Test across Chromium, Firefox, and WebKit with one API.",
+    "url": "https://playwright.dev",
+    "category": "Testing Tools",
+    "tags": ["testing", "e2e", "automation"],
+    "free_tier_detail": "100% free and open-source, no usage limits"
+  },
+  {
+    "id": "lambdatest",
+    "name": "LambdaTest",
+    "description": "Cross-browser testing on 3000+ browsers and OS combinations. Test websites in the cloud.",
+    "url": "https://www.lambdatest.com",
+    "category": "Testing Tools",
+    "tags": ["testing", "browser", "cross-browser"],
+    "free_tier_detail": "Free: 60 min/mo of browser testing, 10 screenshots, 30 responsive tests"
+  },
+  {
+    "id": "icons8",
+    "name": "Icons8",
+    "description": "Free icons, illustrations, photos, and design tools. Massive library with consistent styles.",
+    "url": "https://icons8.com",
+    "category": "Design Resources",
+    "tags": ["design", "icons", "illustrations"],
+    "free_tier_detail": "Free tier with PNG icons, illustrations (credit required)"
+  },
+  {
+    "id": "undraw",
+    "name": "unDraw",
+    "description": "Open-source illustrations for any project. MIT-licensed SVG illustrations with customizable colors.",
+    "url": "https://undraw.co",
+    "category": "Design Resources",
+    "tags": ["design", "illustrations", "open-source"],
+    "free_tier_detail": "100% free, MIT license, no attribution required"
+  },
+  {
+    "id": "coolors",
+    "name": "Coolors",
+    "description": "Color palette generator. Create, save, and export color schemes. Great for design inspiration.",
+    "url": "https://coolors.co",
+    "category": "Design Resources",
+    "tags": ["design", "colors", "palette"],
+    "free_tier_detail": "Free: unlimited palette generation, export, color picker"
+  },
+  {
+    "id": "fontsource",
+    "name": "Fontsource",
+    "description": "Self-host open-source fonts for privacy and performance. Drop-in replacement for Google Fonts with npm packages.",
+    "url": "https://fontsource.org",
+    "category": "Design Resources",
+    "tags": ["design", "fonts", "typography"],
+    "free_tier_detail": "100% free and open-source, no CDN tracking"
+  },
+  {
+    "id": "heroicons",
+    "name": "Heroicons",
+    "description": "Beautiful hand-crafted SVG icons by the Tailwind CSS team. Outline and solid variants available.",
+    "url": "https://heroicons.com",
+    "category": "Design Resources",
+    "tags": ["design", "icons", "svg"],
+    "free_tier_detail": "100% free, MIT license, no attribution required"
+  },
+  {
+    "id": "mongodb-atlas",
+    "name": "MongoDB Atlas",
+    "description": "Fully-managed MongoDB database in the cloud. Free shared cluster to get started with modern applications.",
+    "url": "https://www.mongodb.com/atlas",
+    "category": "Databases",
+    "tags": ["database", "nosql", "mongodb"],
+    "free_tier_detail": "Free: 512MB storage, shared cluster, forever free — no credit card"
+  },
+  {
+    "id": "supabase",
+    "name": "Supabase",
+    "description": "Open-source Firebase alternative. PostgreSQL database with auth, storage, realtime subscriptions, and Edge Functions.",
+    "url": "https://supabase.com",
+    "category": "Databases",
+    "tags": ["database", "postgresql", "backend", "auth"],
+    "free_tier_detail": "Free: 500MB database, 1GB file storage, 50K users, realtime, API"
+  },
+  {
+    "id": "planetscale",
+    "name": "PlanetScale",
+    "description": "Serverless MySQL database platform with branching workflows (like Git for databases). Generous free tier.",
+    "url": "https://planetscale.com",
+    "category": "Databases",
+    "tags": ["database", "mysql", "serverless"],
+    "free_tier_detail": "Free: 1GB storage, 100M row reads/mo, 10M row writes/mo, branch limit"
+  },
+  {
+    "id": "neon",
+    "name": "Neon",
+    "description": "Serverless Postgres with branching, instant provisioning, and connection pooling. Separate compute and storage.",
+    "url": "https://neon.tech",
+    "category": "Databases",
+    "tags": ["database", "postgresql", "serverless"],
+    "free_tier_detail": "Free: 500MB storage, 100hrs compute/mo, branching, pooling"
+  },
+  {
+    "id": "redis-stack",
+    "name": "Redis Stack / Upstash",
+    "description": "Serverless Redis with global replication. Free tier for caching, rate limiting, and real-time apps.",
+    "url": "https://upstash.com",
+    "category": "Databases",
+    "tags": ["database", "redis", "caching", "serverless"],
+    "free_tier_detail": "Free: 10MB database, 5K commands/s, global replication"
+  },
+  {
+    "id": "sentry",
+    "name": "Sentry",
+    "description": "Application performance monitoring and error tracking. Tracks exceptions, performance, and crashes across stacks.",
+    "url": "https://sentry.io",
+    "category": "Monitoring",
+    "tags": ["monitoring", "errors", "performance"],
+    "free_tier_detail": "Free: 5K events/mo, 1 user, unlimited projects, community support"
+  },
+  {
+    "id": "uptimerobot",
+    "name": "UptimeRobot",
+    "description": "Website monitoring service that checks your sites every 5 minutes. Get alerts via email, SMS, or Slack.",
+    "url": "https://uptimerobot.com",
+    "category": "Monitoring",
+    "tags": ["monitoring", "uptime", "alerts"],
+    "free_tier_detail": "Free: 50 monitors at 5-min intervals, alerts via email/slack"
+  },
+  {
+    "id": "datadog",
+    "name": "Datadog",
+    "description": "Cloud-scale monitoring for infrastructure, applications, logs, and security. Generous free tier for developers.",
+    "url": "https://www.datadoghq.com",
+    "category": "Monitoring",
+    "tags": ["monitoring", "infrastructure", "logs"],
+    "free_tier_detail": "Free: 5 hosts, 1M custom metrics, 5M log events/mo, 1-day retention"
+  },
+  {
+    "id": "grafana",
+    "name": "Grafana Cloud",
+    "description": "Metrics, logs, and traces dashboard. Free tier includes observability with Prometheus and Loki.",
+    "url": "https://grafana.com",
+    "category": "Monitoring",
+    "tags": ["monitoring", "observability", "dashboards"],
+    "free_tier_detail": "Free: 10K metrics, 50GB logs, 50GB traces, 14-day retention"
+  },
+  {
+    "id": "betterstack",
+    "name": "Better Stack (formerly Uptime)",
+    "description": "Modern uptime monitoring with beautiful status pages, incident management, and public API.",
+    "url": "https://betterstack.com",
+    "category": "Monitoring",
+    "tags": ["monitoring", "uptime", "status-page"],
+    "free_tier_detail": "Free: 3 monitors at 3-min intervals, 1 status page, team collaboration"
+  }
+]
