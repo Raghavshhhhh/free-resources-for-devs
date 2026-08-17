@@ -297,6 +297,15 @@
     "free_tier_detail": "Free: 60 min/mo of browser testing, 10 screenshots, 30 responsive tests"
   },
   {
+    "id": "agent-qa",
+    "name": "Agent QA",
+    "description": "Natural-language QA for web and mobile apps through CLI and MCP. Current releases use the source-available FSL-1.1-ALv2 license rather than an OSI-approved open-source license.",
+    "url": "https://github.com/vostride/agent-qa",
+    "category": "Testing Tools",
+    "tags": ["testing", "automation", "web", "mobile", "mcp"],
+    "free_tier_detail": "Package: $0. Configured model, browser, or device providers may charge separately"
+  },
+  {
     "id": "icons8",
     "name": "Icons8",
     "description": "Free icons, illustrations, photos, and design tools. Massive library with consistent styles.",
